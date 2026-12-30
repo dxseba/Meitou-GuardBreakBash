@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "CombatSystem.ApplyBlocked, ApplyBlow, Stagger or _write not found: Guard Break & Bash is off (the port needs an update)"
+msgstr "CombatSystem.ApplyBlocked, ApplyBlow, Stagger или _write не найден: Guard Break & Bash отключен (порт нуждается в обновлении)"
+
+msgid "Max of STR, DEX, TGH"
+msgstr "Макс из STR, DEX, TGH"
+
+msgid "Max of STR, DEX"
+msgstr "Макс из STR, DEX"
+
+msgid "Weighted average"
+msgstr "Средневзвешенное значение"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Balance preset"
+msgstr "Предустановленный баланс"
+
+msgid "Recommended, Growth and Vanilla share 17.5 % at equal stats, 2.5 % minimum and 47.5 % maximum."
+msgstr "Рекомендуемый рост и доля ванили 17.5 % при равных показателях, 2.5 % минимальный и 47.5 Максимум %."
+
+msgid "Allow both effects"
+msgstr "Допускать оба эффекта"
+
+msgid "Off: Guard Break is skipped when Bash was applied on the same block."
+msgstr "Off: Guard Break пропускается, когда Bash был применен на том же блоке."
+
+msgid "Effective stats"
+msgstr "Эффективная статистика"
+
+msgid "On: current stats with equipment and injuries. Off: base stats."
+msgstr "On: текущая статистика с оборудованием и травмами. Выключено: базовая статистика."
+
+msgid "Ignore already stumbling"
+msgstr "Игнорировать уже спотыкаясь"
+
+msgid "A character already stumbling is not staggered again."
+msgstr "Персонаж, который уже спотыкается, больше не шатается."
+
+msgid "Template max age (ms)"
+msgstr "Шаблон max age (ms)"
+
+msgid "How old the last real stagger of a character (or of anyone) may be to serve as the model."
+msgstr "Насколько старым может быть последний настоящий шатёр персонажа (или кого-либо ещё), чтобы служить моделью?"
+
+msgid "Minimum template observations"
+msgstr "Минимальные шаблонные замечания"
+
+msgid "Log rolls"
+msgstr "Лог-роллы"
+
+msgid "Writes each roll to the mod log."
+msgstr "Записывает каждый бросок в журнал модов."
+
+msgid "Log stagger"
+msgstr "Лог Шэггер"
+
+msgid "Writes each applied or skipped stagger to the mod log."
+msgstr "Записывает каждый приложенный или пропущенный штэггер в журнал модов."
+
+msgid "Max log lines"
+msgstr "Макс Лог Линг"
+
+msgid "Bash"
+msgstr "Баш"
+
+msgid "On a successful block, the attacker may stumble."
+msgstr "На удачном блоке злоумышленник может споткнуться."
+
+msgid "Base chance (%)"
+msgstr "Базовый шанс (%)"
+
+msgid "Minimum chance (%)"
+msgstr "Минимальный шанс (%)"
+
+msgid "Maximum chance (%)"
+msgstr "Максимальная вероятность (%)"
+
+msgid "Negative mid difference"
+msgstr "Отрицательная средняя разница"
+
+msgid "Negative mid chance (%)"
+msgstr "Отрицательный средний шанс (%)"
+
+msgid "Negative cap difference"
+msgstr "Отрицательная разность шапок"
+
+msgid "Positive mid difference"
+msgstr "Положительная средняя разница"
+
+msgid "Positive mid chance (%)"
+msgstr "Положительный средний шанс (%)"
+
+msgid "Positive cap difference"
+msgstr "Превышение предела"
+
+msgid "Cooldown (ms)"
+msgstr "Охлаждение (мс)"
+
+msgid "Force multiplier"
+msgstr "Умножитель силы"
+
+msgid "Minimum force"
+msgstr "Минимальная сила"
+
+msgid "Blocker force"
+msgstr "Блокирующая сила"
+
+msgid "Blocker strength weight"
+msgstr "Силовой вес блокатора"
+
+msgid "Blocker dexterity weight"
+msgstr "Блокирующий вес ловкости"
+
+msgid "Blocker toughness weight"
+msgstr "Вес прочности блокатора"
+
+msgid "Attacker resistance"
+msgstr "Сопротивление атакующим"
+
+msgid "Attacker strength weight"
+msgstr "Силовой вес атакующего"
+
+msgid "Attacker dexterity weight"
+msgstr "Злоумышленник ловкости веса"
+
+msgid "Attacker toughness weight"
+msgstr "Нападающий вязкость веса"
+
+msgid "Guard Break"
+msgstr "Гвардейский прорыв"
+
+msgid "On a successful block, the blocker may stumble."
+msgstr "На успешном блоке блокатор может споткнуться."
+
+msgid "Attacker force"
+msgstr "Сила нападающего"
+
+msgid "Blocker resistance"
+msgstr "Сопротивление блокатора"
+
+msgid "target was not eligible for stagger."
+msgstr "Цель не имела права на пошатывание."
+
+msgid "target CombatClass was null."
+msgstr "Цель CombatClass была нулевой."
+
+msgid "selected native bodyPart was null."
+msgstr "Выбранное родное телоPart было недействительным."
+
+msgid "no native stumble template was available."
+msgstr "Никакой родной шаблон спота не был доступен."
+
+msgid "target cooldown active."
+msgstr "Активное охлаждение цели."
+
+msgid "Log limit reached; further lines suppressed."
+msgstr "Достигнут предел логарифма; дальнейшие линии подавлены."

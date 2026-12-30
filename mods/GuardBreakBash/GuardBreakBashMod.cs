@@ -15,6 +15,7 @@ public sealed class GuardBreakBashMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         if (!CombatAccess.Install(context.Harmony, context.Log)) return;
 
